@@ -1,0 +1,59 @@
+{
+  "cache": {
+    "passed": true,
+    "pairs": 5,
+    "coldNull": 5,
+    "coldSelects": 5,
+    "hotSelects": 0
+  },
+  "likeIdempotency": {
+    "passed": true,
+    "before": {
+      "likes": 0,
+      "actionRows": 0,
+      "likeMessages": 0
+    },
+    "rounds": [
+      {
+        "liked": true,
+        "state": {
+          "likes": 1,
+          "actionRows": 1,
+          "likeMessages": 1
+        },
+        "success": 50,
+        "newlyLiked": 1,
+        "passed": true
+      },
+      {
+        "liked": false,
+        "state": {
+          "likes": 0,
+          "actionRows": 0,
+          "likeMessages": 1
+        },
+        "success": 50,
+        "newlyLiked": 0,
+        "passed": true
+      }
+    ]
+  },
+  "aiLimit": {
+    "passed": true,
+    "activeDuringGate": 4,
+    "admitted": 4,
+    "overflow": 6,
+    "recovered": true,
+    "sameIpRejected": true,
+    "modelFirstTurnsWhileHeld": 4,
+    "minimumModelDelayMs": 250,
+    "overflowLatencyRangeMs": [
+      16.769,
+      19.686
+    ],
+    "admittedLatencyRangeMs": [
+      1419.145,
+      1423.703
+    ]
+  }
+}

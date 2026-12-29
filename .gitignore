@@ -1,0 +1,44 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.yaml
+*.pem
+*.key
+*.p12
+*.jks
+
+# Build tools and editors
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+*.iml
+target/
+build/
+dist/
+node_modules/
+
+# Local benchmark runs and application data
+/performance/.lab/
+/performance/results/
+/performance/setup-evidence/
+logs/
+runs/
+*.log
+*.jsonl
+*.sql
+*.sqlite*
+*.db
+*.jar
+*.zip
+*.gz
+.DS_Store
+Thumbs.db
